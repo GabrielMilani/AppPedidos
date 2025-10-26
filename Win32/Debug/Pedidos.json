@@ -1,0 +1,10 @@
+[
+    {
+        "Codigo": 1,
+        "Numero": "PED-0001",
+        "Cliente": "Karen",
+        "DataEmissao": "26\/10\/2025",
+        "ValorTotal": 2.0,
+        "Status": "spFaturado"
+    }
+]
